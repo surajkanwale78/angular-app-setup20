@@ -1,1 +1,10 @@
 <h1>Parent Component</h1>
+<input
+  type="text"
+  placeholder="Search User"
+  [formControl]="searchControl"
+/>
+
+@for(user of users; track user.id){
+  <p>{{ user.name }}</p>
+}
